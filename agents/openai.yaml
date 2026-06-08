@@ -1,0 +1,4 @@
+interface:
+  display_name: "Superlinear"
+  short_description: "Run Linear tasks through Superpowers."
+  default_prompt: "Use superlinear with this Linear issue to create the worktree, run the Superpowers spec and plan workflow, then prepare the approved Linear rewrite."
